@@ -30,13 +30,14 @@ Texans stomped steelers, I refuse to build things on windows through GUIs.
 
 ## Windows, Resentment
 
-I continually run into tangential windows or VS Code or PS issues when trying to actually build on windows.
+I continually lose momentum to weird PowerShell behavior, path nonsense, environment differences, or VS Code extensions behaving differently than the workflows I've already internalized on Linux.
+Half the time the actual programming problem is solved in twenty minutes and the next two hours are spent negotiating with the environment.
+At this point I increasingly see Windows as a compatibility layer for software that expects GUIs, not as the environment I actually want to engineer in.
+All the networking, scripting, automation, and infrastructure stuff I actually care about already feels more natural in a Unix environment anyway.
 
-I don't plan on using windows for any application building, mostly just DSA's.
+Once your workflow becomes terminal-first, going back starts to feel weirdly restrictive.
 
-All my network programming will be on arch (thank God), so I say screw it -- I'm using arch for producing things and windows for sandbox stuff (maybe a container or prob WSL for schoolwork, but idk).
-
-I've spent two day's solving new problems for things that I'm already familiar with on arch, so why would I spend the time on windows when I'll be using zsh professionaly on a mac anyway.
+I've spent two days solving environment problems for workflows I already understand perfectly fine on Arch, so at some point the answer becomes obvious: use the environment that lets you build instead of the one you're constantly negotiating with.
 
 <div class="tenor-gif-embed" data-postid="14831631602349693342" data-share-method="host" data-aspect-ratio="2" data-width="100%">
 <a href="https://tenor.com/view/yeah-i-like-microsoft-microsoft-sucks-windows-sucks-windows-11-sucks-windows-10-gigachad-gif-14831631602349693342">
