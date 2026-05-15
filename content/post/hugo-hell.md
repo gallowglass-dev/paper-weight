@@ -22,8 +22,6 @@ categories = [
 series = [
 "Build Log",
 ]
-
-weight = 10
 +++
 
 ---

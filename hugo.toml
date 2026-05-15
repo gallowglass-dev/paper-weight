@@ -14,7 +14,7 @@ ignoreErrors = ["error-remote-getjson"]
 
 [params]
   color = 'linen'
-  avatar = '/img/avatar.png'
+  avatar = 'https://matthew-mccabe.com/img/avatar.png'
   instagram = '_matthew_mccabe'
   linkedin = 'matt-james-mccabe'
   name = 'Matt McCabe'
@@ -37,15 +37,10 @@ ignoreErrors = ["error-remote-getjson"]
     url = "/about/"
     weight = 10
   [[menu.main]]
-    identifier = "gallery"
-    name = "Gallery"
-    url = "/Gallery/"
-    weight = 10
-  [[menu.main]]
     identifier = "contact"
     name = "Contact"
     url = "/contact/"
-    weight = 10
+    weight = 20
 
 
 

@@ -1,10 +1,9 @@
 +++
 title = "Contact"
-description = "Hugo, the world's fastest framework for building websites"
+description = "Links and contact information"
 date = "2026-01-04"
-aliases = ["about-us", "about-hugo", "contact"]
 author = "JSON Alexander"
 +++
 
-- [github.com/mccabematthew](https://github.com/mccabematthew)
-- [Portfolio]() WIP
+- [GitHub](https://github.com/mccabematthew)
+- [Portfolio](https://ec2-18-116-70-40.us-east-2.compute.amazonaws.com/hw14/portfolio.html)
