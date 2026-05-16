@@ -108,6 +108,7 @@ Even at a small scale, the architecture starts to become really compelling once 
 
 Full disclosure, this is naive as I didn't test out other CSPs, so dont take it as gospel. That being said it has been a great experience so far and I plan to at least branch out into cloudflare pages and GCP at some point as well.
 
+
 Please feel free to drop me a line if there is something I missed, messed up, or an opportunity I'm not taking advantage of and I'll update this!
 
 Here are a few examples:

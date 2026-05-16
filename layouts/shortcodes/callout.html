@@ -1,0 +1,29 @@
+{{- $type := .Get "type" | default "note" -}}
+
+{{- $styles := dict
+  "note" "border-blue-500/30 bg-blue-500/10 text-blue-950 dark:text-blue-100"
+  "warning" "border-yellow-500/40 bg-yellow-500/10 text-yellow-950 dark:text-yellow-100"
+  "danger" "border-red-500/40 bg-red-500/10 text-red-950 dark:text-red-100"
+  "success" "border-green-500/40 bg-green-500/10 text-green-950 dark:text-green-100"
+  "naive" "border-orange-500/40 bg-orange-500/10 text-orange-950 dark:text-orange-100"
+-}}
+
+<div class="my-6 rounded-2xl border p-4 shadow-sm {{ index $styles $type }}">
+  <div class="prose-p:my-0">
+    {{ .Inner | markdownify }}
+  </div>
+</div>{{- $type := .Get "type" | default "note" -}}
+
+{{- $styles := dict
+  "note" "border-blue-500/30 bg-blue-500/10 text-blue-950 dark:text-blue-100"
+  "warning" "border-yellow-500/40 bg-yellow-500/10 text-yellow-950 dark:text-yellow-100"
+  "danger" "border-red-500/40 bg-red-500/10 text-red-950 dark:text-red-100"
+  "success" "border-green-500/40 bg-green-500/10 text-green-950 dark:text-green-100"
+  "naive" "border-orange-500/40 bg-orange-500/10 text-orange-950 dark:text-orange-100"
+-}}
+
+<div class="my-6 rounded-2xl border p-4 shadow-sm {{ index $styles $type }}">
+  <div class="prose-p:my-0">
+    {{ .Inner | markdownify }}
+  </div>
+</div>
