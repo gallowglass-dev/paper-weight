@@ -1,5 +1,13 @@
 @reference './app.css';
 
+@import './css/shortcodes/tab.css';
+@import './css/shortcodes/callout.css';
+@import './css/shortcodes/terminal.css';
+@import './css/shortcodes/badge.css';
+@import './css/shortcodes/buildlog.css';
+@import './css/shortcodes/figure-glow.css';
+@import './css/shortcodes/arch-card.css';
+
 
 .test-glow {
   box-shadow: 0 0 30px rgba(59, 130, 246, 0.25);
