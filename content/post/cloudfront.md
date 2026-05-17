@@ -21,6 +21,24 @@ series = [
 ]
 +++
 
+
+{{< tabs "tab-group-name" >}}
+
+{{< tab "first" >}}
+First Tab
+{{< /tab >}}
+
+{{< tab "second" >}}
+Second Tab
+{{< /tab >}}
+
+{{< tab "third" >}}
+Third Tab
+{{< /tab >}}
+
+{{< /tabs >}}
+
+
 ---
 
 I do not want to host a site from my homelab, I want:
