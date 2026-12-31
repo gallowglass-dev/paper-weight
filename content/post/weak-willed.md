@@ -16,7 +16,7 @@ series:
   - Raw Indignation
 ---
 
-Carolina beat the Steelers, but really the Steelers beat the Steelers
+Carolina beat the Steelers, but really, the Steelers beat the Steelers
 
 <!--more-->
 
@@ -43,6 +43,13 @@ in a lockerroom thats been experiencing an influx since 2017.
 Howard could be good with time, but may never touch the field in a starter role ever again in his career. It was really 
 sad to see the guy get set up for failure in such a tough way. I hope Howard is given another chance next season, and I hope
 he is able to move past being turned into a meme - embarrassed on the world stage by bad leadership.
+
+## Silver Lining
+
+The good news is that the Cowboys are 5-10 and the bottom of the division Ravens literally cant tie their own shoelaces.
+We also still have the opportunity to clinch given a win sunday and a loss by the Browns or Pats.
+
+{{< youtube 2jXoALNJFtU >}}
 
 ---
 
